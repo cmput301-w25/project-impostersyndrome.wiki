@@ -4,7 +4,7 @@
 
 | Name        | CCID   | GitHub Username |
 | ----------- | ------ | --------------- |
-| Roshan Baniseeti | banisett | Roshan1299     |  //Dont worry about the table, ill fix it
+| Roshan Baniseeti | banisett | Roshan1299     |  
 | [Full Name] | [CCID] | [@username]     |
 | [Full Name] | [CCID] | [@username]     |
 | [Full Name] | [CCID] | [@username]     |
