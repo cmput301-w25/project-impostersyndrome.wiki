@@ -2,6 +2,15 @@
 
 ## Members
 
+| Name        | CCID   | GitHub Username |
+| ----------- | ------ | --------------- |
+| [Full Name] | [CCID] | [@username]     |
+| [Full Name] | [CCID] | [@username]     |
+| [Full Name] | [CCID] | [@username]     |
+| [Full Name] | [CCID] | [@username]     |
+| [Full Name] | [CCID] | [@username]     |
+| [Full Name] | [CCID] | [@username]     |
+
 
 ## Meetings
 
