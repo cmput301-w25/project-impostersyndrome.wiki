@@ -14,4 +14,4 @@
 
 ## Meetings
 
-- [Jan 29th - 2025](#Jan-29th---2025)
+- [Jan 29th](#Jan-29th)
