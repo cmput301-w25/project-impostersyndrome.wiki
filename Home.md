@@ -7,7 +7,7 @@
 | Roshan Baniseeti | banisett | Roshan1299     |  
 | Bhuvan Veeravalli | bhuvanac | bhuvanchandar7     |
 | [Full Name] | [CCID] | [@username]     |
-| [Full Name] | [CCID] | [@username]     |
+| Eric Mo | emo2 | emo2     |
 | [Full Name] | [CCID] | [@username]     |
 | [Full Name] | [CCID] | [@username]     |
 
