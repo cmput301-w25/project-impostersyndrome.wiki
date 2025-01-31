@@ -9,7 +9,7 @@
 | Garrick Tse | gtse1 | garrrrrrrr     |
 | Eric Mo | emo2 | cire005    |
 | Ali Zain Malik | alizain | alizainmalik |
-| [Full Name] | [CCID] | [@username]     |
+| Rayan Zhi | rzhi | rayanzhi9   |
 
 
 ## Meetings
