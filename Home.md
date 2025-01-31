@@ -14,7 +14,7 @@
 
 ## Meetings
 
-- [Jan 29th](#Jan-29th)
+- [Jan 29th](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Jan-29th)
 
 ## Project Milestones
 
