@@ -8,7 +8,7 @@
 | Bhuvan Veeravalli | bhuvanac | bhuvanchandar7     |
 | Garrick Tse | gtse1 | garrrrrrrr     |
 | Eric Mo | emo2 | emo2     |
-| [Full Name] | [CCID] | [@username]     |
+| Ali Zain Malik | alizain | alizainmalik |
 | [Full Name] | [CCID] | [@username]     |
 
 
