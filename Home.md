@@ -5,7 +5,7 @@
 | Name        | CCID   | GitHub Username |
 | ----------- | ------ | --------------- |
 | Roshan Baniseeti | banisett | Roshan1299     |  
-| [Full Name] | [CCID] | [@username]     |
+| Bhuvan Veeravalli | bhuvanac | bhuvanchandar7     |
 | [Full Name] | [CCID] | [@username]     |
 | [Full Name] | [CCID] | [@username]     |
 | [Full Name] | [CCID] | [@username]     |
