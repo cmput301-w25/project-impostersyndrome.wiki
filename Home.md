@@ -15,3 +15,8 @@
 ## Meetings
 
 - [Jan 29th](#Jan-29th)
+
+## Project Milestones
+
+- Part 1:
+  * []
