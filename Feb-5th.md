@@ -7,6 +7,12 @@
 - [x] 
 - [x] 
 
+## Clarifications 
+
+- Labels for each user story can be decided as we move ahead. (Project Manager)
+- Discuss About Halfway Milestone. (Team)
+- UI Mockups , Sequence Diagram and CRC Cards (Team)
+
 ## Planned Work
 
 Organize a Plan on how to Complete the requirements of Project Part 2
