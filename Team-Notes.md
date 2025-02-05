@@ -5,6 +5,7 @@
 - Add Mood Event Dialog [Emojis, Description, Photos]
 - Following Screen [Mood Events of Others] [Have some icon "A"]
 - Search Username and Request follow Page [When pressed "A"]
+- See requests sent to you Page
 - Side Nav [Profile, Followers, Following, Requests]
 - User Profile
 
