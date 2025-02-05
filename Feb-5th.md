@@ -19,9 +19,9 @@
 
 Organize a Plan on how to Complete the requirements of Project Part 2
 
--
--
--
+- Product BackLog
+- Object-Oriented Analysis and CRC Cards
+- UI Mock up and Storyboard Sequence
 
 ## Contribution
 
