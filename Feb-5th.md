@@ -1,11 +1,11 @@
 ## Attendance
 
-- [x] Roshan
-- [x] Garrick
-- [x] Bhuvan
-- [x] Eric
-- [x] Zain
-- [x] Rayan
+- [ ] Roshan
+- [ ] Garrick
+- [ ] Bhuvan
+- [ ] Eric
+- [ ] Zain
+- [ ] Rayan
 
 ## Clarifications 
 
@@ -25,5 +25,15 @@ Organize a Plan on how to Complete the requirements of Project Part 2
 
 ## Contribution
 
--
--
+- Roshan
+     * s
+- Garrick
+     * s
+- Bhuvan
+     * s
+- Eric
+     * s
+- Zain
+     * s
+- Rayan
+     * s
