@@ -11,6 +11,7 @@
 
 - Labels for each user story can be decided as we move ahead. (Project Manager)
 - Backlog Column instead of user story. (Project Manager)
+- UI Mockups without color and basic. (Project Manager)
 - Discuss About Halfway Milestone. (Team)
 - UI Mockups , Sequence Diagram and CRC Cards (Team)
 
