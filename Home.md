@@ -21,5 +21,5 @@
 - Part 1:
   * []
 - Part 2:
-  * [Object-Oriented Analysis] (https://github.com/cmput301-w25/project-impostersyndrome/wiki/CRC-Cards)
+  * [Object-Oriented Analysis](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Object‐Oriented-Analysis)
   * []
