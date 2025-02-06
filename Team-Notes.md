@@ -5,6 +5,7 @@
 - Home Screen [All Moods,Add Button, My Moods, Following]
 - Following Screen [Mood Events of Others] [Have some icon "A"]<Br>
 [By Rayan]
+- Add Mood Event Dialog [Emojis, Description, Photos]
 - Add Mood Event Dialog [Emojis, Description, Photos]<Br>
 [By Roshan]
 - Search Username and Request follow Page [When pressed "A"]<Br>
