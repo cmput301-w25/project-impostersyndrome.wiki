@@ -1,11 +1,11 @@
 ## Attendance
 
-- [ ] Roshan
-- [ ] Garrick
-- [ ] Bhuvan
-- [ ] Eric
-- [ ] Zain
-- [ ] Rayan
+- [x] Roshan
+- [x] Garrick
+- [x] Bhuvan
+- [x] Eric
+- [x] Zain
+- [x] Rayan
 
 ## Clarifications 
 
