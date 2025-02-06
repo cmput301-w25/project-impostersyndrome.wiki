@@ -1,16 +1,16 @@
 - Login Screen
 - Signup Screen
-- Forgot Password Screen
+- Forgot Password Screen <Br>
 [By Eric]
 - Home Screen [All Moods,Add Button, My Moods, Following]
-- Following Screen [Mood Events of Others] [Have some icon "A"]
+- Following Screen [Mood Events of Others] [Have some icon "A"]<Br>
 [By Rayan]
-- Add Mood Event Dialog [Emojis, Description, Photos]
+- Add Mood Event Dialog [Emojis, Description, Photos]<Br>
 [By Roshan]
-- Search Username and Request follow Page [When pressed "A"]
+- Search Username and Request follow Page [When pressed "A"]<Br>
 [By Zain]
 - See requests sent to you Page
-- User Profile
+- User Profile<Br>
 [By Garrick]
 
 Maps and Filtering {Ask everyone}<br>
