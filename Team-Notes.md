@@ -2,7 +2,7 @@
 - Signup Screen
 - Forgot Password Screen <Br>
 [By Eric]
-- Home Screen [All Moods,Add Button, My Moods, Following]
+- Home Screen [All Moods,Add Button, My Moods, Following] [Have a filter icon]
 - Following Screen [Mood Events of Others] [Have some icon "A"]<Br>
 [By Rayan]
 - Add Mood Event Dialog [Emojis, Description, Photos]
