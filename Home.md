@@ -14,12 +14,14 @@
 
 ## Meetings
 
-- [Jan 29th](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Jan-29th)
+- [Meeting 1](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Meeting-Minutes-1-%E2%80%90-Jan-29th)
+- [Meeting 2](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Meeting-Minutes-2-%E2%80%90-Feb-5th)
 
 ## Project Milestones
 
 - Part 1:
   * []
 - Part 2:
+  * [Product Backlog](https://github.com/orgs/cmput301-w25/projects/45/views/1)
   * [Object-Oriented Analysis](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Object‐Oriented-Analysis)
   * []
