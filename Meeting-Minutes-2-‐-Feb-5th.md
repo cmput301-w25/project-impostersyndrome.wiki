@@ -15,9 +15,9 @@
 - Discuss About Halfway Milestone. (Team)
 - UI Mockups , Sequence Diagram and CRC Cards (Team)
 
-## Planned Work
+## Meeting Overview
 
-Organize a Plan on how to Complete the requirements of Project Part 2
+Organized a Plan on how to Complete the requirements of Project Part 2
 
 - Product BackLog
 - Object-Oriented Analysis and CRC Cards
