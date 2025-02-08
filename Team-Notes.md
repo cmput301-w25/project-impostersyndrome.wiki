@@ -6,7 +6,8 @@
 - Following Screen [Mood Events of Others] [Have some icon "A"]<Br>
 [By Rayan]
 - Add Mood Event Dialog [Emojis, Description, Photos]
-- Add Mood Event Dialog [Emojis, Description, Photos]<Br>
+- Delete Mood Event Dialog [Emojis, Description, Photos]
+- Edit Mood Event Dialog [Emojis, Description, Photos]<br>
 [By Roshan]
 - Search Username and Request follow Page [When pressed "A"]<Br>
 [By Zain]
