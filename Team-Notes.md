@@ -11,7 +11,7 @@
 [By Roshan]
 - Search Username and Request follow Page <Br>
 [By Zain]
-- See requests sent to you Page
+- See requests sent to you / Following members Page
 - User Profile<Br>
 [By Garrick]
 
