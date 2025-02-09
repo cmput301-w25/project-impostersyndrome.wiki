@@ -9,7 +9,7 @@
 - Delete Mood Event Dialog [Emojis, Description, Photos]
 - Edit Mood Event Dialog [Emojis, Description, Photos]<br>
 [By Roshan]
-- Search Username and Request follow Page [When pressed "A"]<Br>
+- Search Username and Request follow Page <Br>
 [By Zain]
 - See requests sent to you Page
 - User Profile<Br>
