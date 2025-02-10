@@ -10,7 +10,7 @@
 ## Clarifications 
 
 - Login Page priority (Project Manager)
-- Best way to spilt work
+- Best way to spilt work [Branching]
 - 
 
 ## Meeting Overview
