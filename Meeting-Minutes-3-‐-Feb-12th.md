@@ -10,13 +10,16 @@
 ## Clarifications 
 
 - Login Page priority (Project Manager)
-- Best way to spilt work [Branching]
-- 
+- Team Progess(Team)
+- Best way to spilt work for future(Team)[Branching]
 
 ## Meeting Overview
 
+Organized a Plan on how to Complete : 
 
-
+- Acceptance Criteria
+- Ui Mockups
+- Storyboard Sequence
 
 ## Contribution
 
