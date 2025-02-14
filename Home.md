@@ -25,4 +25,4 @@
   * [Product Backlog](https://github.com/orgs/cmput301-w25/projects/45/views/1)
   * [Object-Oriented Analysis](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Object‐Oriented-Analysis)
   * [Ui Mockups](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Ui-Mockups)
-  * [Storyboard Sequence]()
+  * [Storyboard Sequence](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Storyboard-Sequence)
