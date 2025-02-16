@@ -28,6 +28,8 @@ Organized a Plan on how to Complete :
 - Garrick
      
 - Bhuvan
+  * Made Storyboard Sequence
+  * Made UI Mockup for the Side Menu
      
 - Eric
      
