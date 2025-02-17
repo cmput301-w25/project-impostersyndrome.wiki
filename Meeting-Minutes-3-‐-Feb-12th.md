@@ -26,9 +26,9 @@ Organized a Plan on how to Complete :
 - Roshan
   * Designed UI Mockups for:
     * Add Mood Event Dialog 
-    * Delete Mood Event Dialog 
     * Edit Mood Event Dialog 
     * Maps
+  * Attached all UI Mockups and sumbitted
 
 - Garrick
   * Designed UI Mockups for:
