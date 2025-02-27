@@ -1,5 +1,6 @@
+- Social Situation UI PR
 - Readme PR
-- Social Situation UI
+- UI Mockups and StoryBoard Sequence PR
 - UI Cleanup
 - JavaDoc
 - Unit testing
