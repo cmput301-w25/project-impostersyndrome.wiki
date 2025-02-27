@@ -1,0 +1,6 @@
+- Readme PR
+- Social Situation UI
+- UI Cleanup
+- JavaDoc
+- Unit testing
+- UI testing
