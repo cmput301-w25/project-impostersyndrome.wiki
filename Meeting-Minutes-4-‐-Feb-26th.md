@@ -10,7 +10,7 @@
 ## Clarifications 
 
 - Project Part 2 (Project Manager)
-- Test Mode / Production Mode
+- Halfway Milestone
 
 ## Meeting Overview (What we will do)
 
