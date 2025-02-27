@@ -1,11 +1,11 @@
 ## Attendance
 
-- [ ] Roshan
+- [X] Roshan
 - [ ] Garrick
-- [ ] Bhuvan
+- [X] Bhuvan
 - [ ] Eric
-- [ ] Zain
-- [ ] Rayan
+- [X] Zain
+- [X] Rayan
 
 ## Clarifications 
 
@@ -18,7 +18,7 @@
 - Implement Editing and Deleting Moods (US 01.05.01 & 01.06.01)
 - Implement View Mood (US 01.04.01)
 
-## Contribution (What we did)
+## Contribution (What we did past week)
 
 - Roshan
   
