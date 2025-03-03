@@ -17,6 +17,7 @@
 - [Meeting 1](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Meeting-Minutes-1-%E2%80%90-Jan-29th)
 - [Meeting 2](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Meeting-Minutes-2-%E2%80%90-Feb-5th)
 - [Meeting 3](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Meeting-Minutes-3-%E2%80%90-Feb-12th)
+- [Meeting 4](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Meeting-Minutes-4-%E2%80%90-Feb-26th)
 
 ## Project Milestones
 
@@ -27,3 +28,5 @@
   * [Object-Oriented Analysis](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Object‐Oriented-Analysis)
   * [Ui Mockups](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Ui-Mockups)
   * [Storyboard Sequence](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Storyboard-Sequence)
+- Part 3:
+  * [UML Diagrams]()
