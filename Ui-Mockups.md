@@ -1,1 +1,2 @@
-<img width="4569" alt="UI Mockups (1)" src="https://github.com/user-attachments/assets/46bb828b-1d9d-4349-bcf1-710f29bfa365" />
+<img width="4569" alt="UI Mockups (2)" src="https://github.com/user-attachments/assets/e0470fcc-807f-4933-befe-2cff85d2c315" />
+
