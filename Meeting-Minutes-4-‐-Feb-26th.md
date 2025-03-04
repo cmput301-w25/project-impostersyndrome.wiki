@@ -28,6 +28,9 @@
     * Replace System Emojis with Custom Emoji Images for Better UI Consistency
  
 - Garrick
+   * Implemented US 2.01.01 and US 2.04.01
+   * Fixed bugs and conflicts arising from merging
+   * Added button functionality between pages
     
 - Bhuvan
    * Implemented US 03.01.01
