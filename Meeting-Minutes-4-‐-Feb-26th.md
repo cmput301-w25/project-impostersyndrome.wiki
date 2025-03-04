@@ -30,8 +30,9 @@
 - Garrick
     
 - Bhuvan
+   * Implemented US 03.01.01
+   * Added a logout button in MainActivtiy
    
-     
 - Eric
   
      
