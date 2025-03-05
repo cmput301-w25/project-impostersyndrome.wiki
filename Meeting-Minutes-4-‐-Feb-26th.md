@@ -37,8 +37,10 @@
    * Added a logout button in MainActivtiy
    
 - Eric
-  
-     
+  * Implemented US 02.02.01 and US 02.03.01
+  * Fixed merge conflicts and debugged code
+  * Set up references between user posts and images.
+
 - Zain
   
      
