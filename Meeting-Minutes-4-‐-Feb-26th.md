@@ -46,3 +46,9 @@
 
      
 - Rayan
+  * Created the edit page and keeping all aesthetics consistent 
+     * Edit Emojis
+     * Edit Reason
+     * Group/camera options
+
+
