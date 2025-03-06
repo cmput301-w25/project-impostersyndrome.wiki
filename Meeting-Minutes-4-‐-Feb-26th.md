@@ -46,6 +46,7 @@
 
      
 - Rayan
+  * Created the option for users to delete moods
   * Created the edit page and keeping all aesthetics consistent 
      * Edit Emojis
      * Edit Reason
