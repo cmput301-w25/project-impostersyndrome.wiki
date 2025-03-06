@@ -46,6 +46,7 @@
 
      
 - Rayan
+  * Created the main page navigation dock
   * Created the option for users to delete moods
   * Created the edit page and keeping all aesthetics consistent 
      * Edit Emojis
