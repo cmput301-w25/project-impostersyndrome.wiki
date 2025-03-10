@@ -21,22 +21,22 @@
 ## Contribution (What we did past week)
 
 - Roshan
-    
+    - Made Javadocs
  
 - Garrick
-   
+    - Did UI testing
     
 - Bhuvan
-  
+    - Made UML diagram
    
 - Eric
-  
+    - Made CRC cards
 
 - Zain
-  
+    - Did UI testing
 
      
 - Rayan
-  
+    - Did Unit testing
 
 
