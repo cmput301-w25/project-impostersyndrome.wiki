@@ -22,6 +22,7 @@
 
 - Roshan
     - Made Javadocs
+    - Static Analysis of code
  
 - Garrick
     - Did UI testing
