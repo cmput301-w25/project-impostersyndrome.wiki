@@ -29,7 +29,8 @@
     - Fixed Bugs 
 
 - Garrick
-    - 
+    - UI Testing
+    - Bug fixing
     
 - Bhuvan
     - 
