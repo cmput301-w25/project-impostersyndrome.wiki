@@ -13,7 +13,6 @@
 
 ## Meeting Overview (What we will do)
 
-will work on 
    - US 04.04.01
    - US 05.03.01
    - US 05.04.01, 05.05.01, 05.06.01
