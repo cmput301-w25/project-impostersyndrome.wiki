@@ -13,14 +13,21 @@
 
 ## Meeting Overview (What we will do)
 
-
+will work on 
+   - US 04.04.01
+   - US 05.03.01
+   - US 05.04.01, 05.05.01, 05.06.01
+   - US 05.07.01
+   - US 07.02.02
+   - US 07.01.01
 
 ## Contribution (What we did past week)
 
 - Roshan
+    - Refactored Code to MVC packages
     - Implemented US 04.02.01, 04.03.01
     - Working on US 03.03.01, SideNav
-    - Fixed Bugs ()
+    - Fixed Bugs 
 
 - Garrick
     - 
