@@ -33,7 +33,7 @@
     - Bug fixing
     
 - Bhuvan
-    - 
+    - Implemented US 05.01.01, 05.02.01, 05.02.02, 03.02.01
    
 - Eric
     - 
