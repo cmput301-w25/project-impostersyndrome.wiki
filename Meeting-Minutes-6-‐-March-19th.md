@@ -36,7 +36,10 @@
     - Implemented US 05.01.01, 05.02.01, 05.02.02, 03.02.01
    
 - Eric
-    - 
+    - Implemented US 01.07.01
+    - Updated old UI for private and public
+    - Working on US 04.04.01
+
 
 - Zain
     - 
