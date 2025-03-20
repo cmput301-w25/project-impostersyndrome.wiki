@@ -29,8 +29,8 @@
     - Fixed Bugs 
 
 - Garrick
-    - UI Testing
-    - Bug fixing
+    - UI Testing (Edit + Delete Mood UI Tests)
+    - Bug fixing (Fixed character limit in addMoodActivity)
     
 - Bhuvan
     - Implemented US 05.01.01, 05.02.01, 05.02.02, 03.02.01
