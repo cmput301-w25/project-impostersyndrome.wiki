@@ -20,7 +20,7 @@
 - Roshan
     - Implemented Spotify Song Recommendation (Wow Factor)
     - Implemented Full SideNav
-    - Enhanced Social Situation Icons instead of text #191
+    - Enhanced Social Situation Icons instead of text 
     - Implemented smooth tab change betweeen My Moods and Following Moods fragment
     - 
 
