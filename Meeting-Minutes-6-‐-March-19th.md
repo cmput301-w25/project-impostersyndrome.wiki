@@ -19,6 +19,7 @@
    - US 05.07.01
    - US 07.02.02
    - US 07.01.01
+   - Wow Factor
 
 ## Contribution (What we did past week)
 
