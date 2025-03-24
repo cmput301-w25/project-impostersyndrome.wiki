@@ -29,6 +29,7 @@
     
 - Bhuvan
     - Made UML diagram
+    - FIxed bugs in Login pages
    
 - Eric
     - Made CRC cards
