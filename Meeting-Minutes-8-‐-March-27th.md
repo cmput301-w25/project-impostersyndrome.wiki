@@ -15,6 +15,8 @@
 
    - Final Checkup
    - Testing
+   - Javadocs
+   - UML, CRC cards, UI mocksups, Storyboard Sequence (Revised)
 
 ## Contribution (What we did past week)
 
