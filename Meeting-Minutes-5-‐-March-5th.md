@@ -34,7 +34,9 @@
     - Made CRC cards
 
 - Zain
-    - Did UI testing
+    - Did UI testing for Adding Movie
+    - Did UI testing for Editing Movie
+
 
      
 - Rayan
