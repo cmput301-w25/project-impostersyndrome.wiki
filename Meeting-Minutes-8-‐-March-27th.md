@@ -32,6 +32,8 @@
     
     
 - Bhuvan
+    - Implemented US 05.03.01
+    - Fixed bugs regarding visibility of public following moods
    
 - Eric
     
