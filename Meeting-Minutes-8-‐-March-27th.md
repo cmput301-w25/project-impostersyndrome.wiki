@@ -29,6 +29,11 @@
     - Implemented 3 most recent moods in User Profile 
 
 - Garrick
+   - Started on US 6.02.01
+   - Started on revised CRC cards + UML
+   - Implemented filter by text (US 5.06.01, US 4.04.01)
+   - Bug Fixing
+
     
     
 - Bhuvan
