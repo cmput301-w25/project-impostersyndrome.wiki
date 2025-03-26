@@ -41,8 +41,9 @@
     - Fixed bugs regarding visibility of public following moods
    
 - Eric
-    
-
+    - Started on US 07.02.02
+    - Started on US 05.07.01
+    - Started on cascading comments(replies to comments)
 
 - Zain
     - Implemented US 06.01.01
