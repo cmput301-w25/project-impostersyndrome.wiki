@@ -48,7 +48,10 @@
 
      
 - Rayan
-    - Unit Testing 
-    - Fixing Database Errors
+    - Worked on US 07.01.01 
+      - Created new functions to allow a user to edit, add or delete a mood when offline. 
+      - Moods would resync with the firebase database when the user goes back online. 
+      - The user is only restricted to adding, editing or deleting a mood when offline, no other functions are available. 
+    - Start on US 06.03.01
 
 
