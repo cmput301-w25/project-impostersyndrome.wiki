@@ -45,7 +45,9 @@
 
 
 - Zain
-
+    - Implemented US 06.01.01
+    - Started on US 06.04.01
+    - Bug Fixing
 
      
 - Rayan
