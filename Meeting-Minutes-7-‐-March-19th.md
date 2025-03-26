@@ -43,8 +43,8 @@
 
 
 - Zain
-    - Worked on US 06.01.01 in adding location for each mood
-
+    - Implemented US 06.01.01 in adding location for each mood
+    - Bug Fixing
 
      
 - Rayan
