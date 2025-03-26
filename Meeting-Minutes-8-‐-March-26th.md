@@ -8,8 +8,8 @@
 - [X] Rayan
 
 ## Clarifications 
-
-
+- Project Part 4
+- UML Standard notation [Project part 3]
 
 ## Meeting Overview (What we will do)
 
