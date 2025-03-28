@@ -6,4 +6,4 @@ Project Part 3 --> 4
 - Add MVC package struct
 - Make UML Standard Notation
 - Make PR descriptions clear
-- 
+- Meeting Notes
