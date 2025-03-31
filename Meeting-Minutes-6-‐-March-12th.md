@@ -21,7 +21,9 @@
 ## Contribution (What we did past week)
 
 - Roshan
-    - 
+    - Started working on US 04.02.01 and 04.03.01
+    - Fixed bugs regarding project part 3
+    - Made code cleaner
  
 - Garrick
     - 
