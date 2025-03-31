@@ -14,4 +14,5 @@ Project Part 3 --> 4
 - Meeting Notes
 - Added sprint plan notes for 12th march
 - Unit Tests moved out of ExampleUnitTests
+- Added more UI tests
 - Changed author name impostersyndrome in comments
