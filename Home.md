@@ -31,6 +31,11 @@
   * [Storyboard Sequence](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Storyboard-Sequence)
 - Part 3:
   * [UML Diagrams](https://github.com/cmput301-w25/project-impostersyndrome/wiki/UML)
-  * [Crc Cards]
-  * [Ui Mockups]
-  * [Storyboard Sequence]
+  * [Crc Cards](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Object%E2%80%90Oriented-Analysis)
+  * [Ui Mockups](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Ui-Mockups)
+  * [Storyboard Sequence](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Storyboard-Sequence)
+- Part 4:
+  * [Final Ui Mockups]
+  * [Final Storyboard Sequence]
+  * [Final CRC Cards]
+  * 
