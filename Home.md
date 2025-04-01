@@ -19,6 +19,9 @@
 - [Meeting 3](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Meeting-Minutes-3-%E2%80%90-Feb-12th)
 - [Meeting 4](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Meeting-Minutes-4-%E2%80%90-Feb-26th)
 - [Meeting 5](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Meeting-Minutes-5-%E2%80%90-March-5th)
+- [Meeting 6](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Meeting-Minutes-6-%E2%80%90-March-12th)
+- [Meeting 7](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Meeting-Minutes-7-%E2%80%90-March-19th)
+- [Meeting 8](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Meeting-Minutes-8-%E2%80%90-March-26th)
 
 ## Project Milestones
 
