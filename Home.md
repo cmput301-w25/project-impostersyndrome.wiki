@@ -31,3 +31,6 @@
   * [Storyboard Sequence](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Storyboard-Sequence)
 - Part 3:
   * [UML Diagrams](https://github.com/cmput301-w25/project-impostersyndrome/wiki/UML)
+  * [Crc Cards]
+  * [Ui Mockups]
+  * [Storyboard Sequence]
