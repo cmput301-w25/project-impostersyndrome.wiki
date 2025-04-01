@@ -35,7 +35,7 @@
   * [Ui Mockups](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Ui-Mockups)
   * [Storyboard Sequence](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Storyboard-Sequence)
 - Part 4:
-  * [Final Ui Mockups]
-  * [Final Storyboard Sequence]
-  * [Final CRC Cards]
+  * [Final Ui Mockups](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Final-UI-Mockups)
+  * [Final Storyboard Sequence](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Final-Storyboard-Sequence)
+  * [Final CRC Cards](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Final-CRC-Cards)
   * 
