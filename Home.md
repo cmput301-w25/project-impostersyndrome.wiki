@@ -41,4 +41,4 @@
   * [Final Ui Mockups](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Final-UI-Mockups)
   * [Final Storyboard Sequence](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Final-Storyboard-Sequence)
   * [Final CRC Cards](https://github.com/cmput301-w25/project-impostersyndrome/wiki/Final-CRC-Cards)
-  * 
+  * [Final UML Diagrams]https://github.com/cmput301-w25/project-impostersyndrome/wiki/Final-UML-Diagrams
